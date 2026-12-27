@@ -1,0 +1,15 @@
+# 빌드 출력
+build/
+out/
+
+# Visual Studio / MSVC
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.suo
+*.user
+
+# 실행 파일 및 사용자별 설정
+*.exe
+wol_hosts.ini
